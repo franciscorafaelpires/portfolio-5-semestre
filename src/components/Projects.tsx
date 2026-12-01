@@ -2,9 +2,12 @@ import { projects } from "../data/portfolio"
 
 const tagColors: Record<string, string> = {
   "React": "text-sky-400",
+  "Flutter": "text-sky-400",
+  "Dart": "text-cyan-400",
   "TypeScript": "text-blue-400",
   "Node.js": "text-emerald-400",
   "PostgreSQL": "text-blue-300",
+  "PostGIS": "text-teal-400",
   "MongoDB": "text-green-400",
   "Spring Boot": "text-emerald-300",
   "Java": "text-orange-400",

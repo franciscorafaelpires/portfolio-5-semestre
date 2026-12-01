@@ -26,6 +26,12 @@ export const personal = {
 
 export const projects: Project[] = [
   {
+    title: "Geomash",
+    description: "Projeto do 5º semestre - aplicação desenvolvida para a Tecsys para planejar a cobertura de radiofrequência em redes de distribuição de energia e recomendar locais para instalação de gateways.",
+    tags: ["Flutter", "Dart", "TypeScript", "Node.js", "Python", "PostgreSQL", "PostGIS"],
+    repoUrl: "https://github.com/Equipe-Beavers/API-5-Sem-Tecsys",
+  },
+  {
     title: "GeneSys",
     description: "Projeto do 4º semestre - sistema IoT de gerenciamento de estações meteorológicas.",
     tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "MongoDB"],
