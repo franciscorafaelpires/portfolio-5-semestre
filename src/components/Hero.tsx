@@ -18,7 +18,7 @@ export function Hero() {
             }}
           />
           <img
-            src="/fotoPerf.jpeg"
+            src={`${import.meta.env.BASE_URL}fotoPerf.jpeg`}
             alt={personal.name}
             className="relative w-28 h-28 sm:w-32 sm:h-32 md:w-36 md:h-36 rounded-full object-cover border-2 border-bg"
           />
